@@ -1,0 +1,20 @@
+{
+  "id": "calmtechnology-ch-github-io",
+  "name": "calmtechnology-ch.github.io",
+  "description_fr": "Official static website of CalmTechnology — embedded systems, ESP32, Arduino, AI, voice interfaces, and open-source software",
+  "description_en": "Official static website of CalmTechnology — embedded systems, ESP32, Arduino, AI, voice interfaces, and open-source software.",
+  "category": "tools",
+  "hardware": [],
+  "technologies": [
+    "Astro"
+  ],
+  "version": null,
+  "status": "active",
+  "license": null,
+  "validation_fr": null,
+  "validation_en": null,
+  "githubUrl": "https://github.com/calmtechnology-ch/calmtechnology-ch.github.io",
+  "image": null,
+  "featured": false,
+  "public": true
+}
