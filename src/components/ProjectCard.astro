@@ -13,6 +13,9 @@ const t = getTranslations(locale);
 
 const description = locale === 'fr' ? data.description_fr : data.description_en;
 const validation = locale === 'fr' ? data.validation_fr : data.validation_en;
+const features = locale === 'fr' ? data.features_fr : data.features_en;
+const compatibility = locale === 'fr' ? data.compatibility_fr : data.compatibility_en;
+const appCta = (locale === 'fr' ? data.appCta_fr : data.appCta_en) || t.projects.openApp;
 const categoryLabel = t.categories[data.category].short;
 const statusLabel = t.projects.statusLabels[data.status];
 const statusClass = `badge-status-${data.status}`;
@@ -40,6 +43,14 @@ const statusClass = `badge-status-${data.status}`;
 
   <p class="project-card-desc">{description}</p>
 
+  {features.length > 0 && (
+    <ul class="project-features" aria-label={t.projects.features}>
+      {features.map((feature) => (
+        <li>{feature}</li>
+      ))}
+    </ul>
+  )}
+
   <div class="project-meta">
     {data.hardware.length > 0 && (
       <div class="meta-row">
@@ -59,6 +70,13 @@ const statusClass = `badge-status-${data.status}`;
       </div>
     )}
 
+    {compatibility && (
+      <div class="meta-row meta-row-validation">
+        <span class="meta-label">{t.projects.compatibility}</span>
+        <span class="meta-note">{compatibility}</span>
+      </div>
+    )}
+
     {validation && (
       <div class="meta-row meta-row-validation">
         <span class="meta-label">{t.projects.validation}</span>
@@ -68,6 +86,17 @@ const statusClass = `badge-status-${data.status}`;
   </div>
 
   <div class="project-card-footer">
+    {data.appUrl && (
+      <a
+        class="btn btn-primary project-app-cta"
+        href={data.appUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>{appCta}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    )}
     {data.githubUrl ? (
       <a
         class="project-repo-link"
@@ -80,8 +109,8 @@ const statusClass = `badge-status-${data.status}`;
         </svg>
         <span>{t.projects.viewOnGithub}</span>
       </a>
-    ) : (
+    ) : !data.appUrl ? (
       <span class="meta-muted">{t.projects.repoUnavailable}</span>
-    )}
+    ) : null}
   </div>
 </article>

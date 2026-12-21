@@ -1,0 +1,37 @@
+{
+  "id": "voicekit-studio",
+  "name": "VoiceKit Studio",
+  "description_fr": "Application web compagnon pour configurer, installer et personnaliser les expériences vocales basées sur VoiceKit sur M5Stack CoreS3 directement depuis le navigateur.",
+  "description_en": "Web companion application to install, configure, and customize VoiceKit-powered voice experiences on M5Stack CoreS3 directly from the browser.",
+  "features_fr": [
+    "Installation du firmware sur M5Stack CoreS3",
+    "Configuration Wi-Fi",
+    "Configuration de l'IA",
+    "Personnalisation de l'assistant vocal",
+    "Découverte des applications pédagogiques sur M5Stack CoreS3"
+  ],
+  "features_en": [
+    "Firmware installation on M5Stack CoreS3",
+    "Wi-Fi configuration",
+    "AI provider configuration",
+    "Voice assistant customization",
+    "Discovery of educational applications on M5Stack CoreS3"
+  ],
+  "category": "applications",
+  "hardware": ["M5Stack CoreS3", "ESP32-S3"],
+  "technologies": ["Web Serial", "VoiceKit", "ESP32-S3", "Chrome", "Edge"],
+  "compatibility_fr": "Compatible avec Google Chrome et Microsoft Edge prenant en charge Web Serial.",
+  "compatibility_en": "Compatible with Google Chrome and Microsoft Edge supporting Web Serial.",
+  "version": null,
+  "status": "active",
+  "license": null,
+  "validation_fr": null,
+  "validation_en": null,
+  "appUrl": "https://calmtechnology-ch.github.io/VoiceKit-Studio-Web/",
+  "appCta_fr": "Ouvrir VoiceKit Studio",
+  "appCta_en": "Open VoiceKit Studio",
+  "githubUrl": "https://github.com/calmtechnology-ch/VoiceKit-Studio-Web",
+  "image": null,
+  "featured": false,
+  "public": true
+}
