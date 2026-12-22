@@ -1,0 +1,89 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1440" height="1886" viewBox="0 0 1440 1886" font-family="Arial, sans-serif" fill="#102d46">
+<title>Du micro au haut-parleur, le trajet de la voix et les cinq applications du CoreS3</title>
+<defs>
+<g id="wave" stroke="currentColor" stroke-width="7" stroke-linecap="round"><path d="M-48 -4v8M-36 -13v26M-24 -7v14M-12 -23v46M0 -14v28M12 -29v58M24 -11v22M36 -17v34M48 -4v8"/></g>
+<g id="arrow" stroke="#11776c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-56 0H56l-11 -11M56 0l-11 11"/></g>
+</defs>
+<rect width="1440" height="1740" fill="#f8fafc"/>
+<g font-weight="bold">
+<use xlink:href="#wave" transform="translate(95 60) scale(.55)" color="#087d71"/>
+<text x="143" y="69" font-size="27">VoiceKit Studio</text>
+<text x="1370" y="67" text-anchor="end" font-size="20" fill="#53697a">CalmTechnology</text>
+<text x="65" y="148" font-size="53">Essayer VoiceKit sur le CoreS3 <tspan fill="#08776d">sans programmer</tspan></text></g>
+<text x="68" y="196" font-size="25" font-weight="400" fill="#425d71" text-anchor="start">Avec VoiceKit Studio, vous installez un assistant prêt à l’emploi et explorez cinq applications sur le M5Stack CoreS3.</text>
+<path d="M66 231L1374 231" stroke="#cfdee8" stroke-width="2"/><rect x="66" y="261" width="54" height="46" rx="12" fill="#08776d"/><text x="93" y="295" font-size="26" font-weight="700" fill="white" text-anchor="middle">1</text>
+<text x="140" y="295" font-size="33" font-weight="700" fill="#102d46" text-anchor="start">Préparez le CoreS3 dans votre navigateur</text>
+<g transform="translate(70 336)">
+<rect y="6" width="360" height="214" rx="15" fill="#dce6ee"/>
+<rect width="360" height="214" rx="15" fill="white" stroke="#aabfce" stroke-width="2"/>
+<path d="M0 36H360" stroke="#ccdae4" stroke-width="2"/>
+<g fill="#9eb5c5"><circle cx="20" cy="18" r="5"/><circle cx="37" cy="18" r="5"/><circle cx="54" cy="18" r="5"/></g>
+<text x="23" y="72" font-size="24" font-weight="bold">VoiceKit Studio</text>
+<g font-size="18"><text x="24" y="110">Assistant</text><text x="24" y="145">Langue</text>
+<g font-weight="bold"><text x="172" y="110">Oscar</text><text x="172" y="145">Français</text></g></g>
+<path d="M310 102l6 6 6 -6M310 137l6 6 6 -6" fill="none" stroke="#58728a" stroke-width="2"/>
+<rect x="23" y="162" width="314" height="37" rx="8" fill="#08776d"/>
+<text x="180" y="187" text-anchor="middle" font-size="18" font-weight="bold" fill="white">Mon assistant</text></g>
+<use xlink:href="#arrow" x="526" y="444"/><g text-anchor="middle"><g transform="translate(780 442)">
+<rect x="-116" y="-111" width="232" height="232" rx="29" fill="#bdcdda"/>
+<rect x="-116" y="-117" width="232" height="232" rx="29" fill="white" stroke="#9fb4c5" stroke-width="2"/>
+<rect x="-106" y="-107" width="212" height="212" rx="22" fill="#101e2c"/>
+<circle cy="-92" r="6" fill="#354e65"/><circle cy="-92" r="3" fill="#7895ae"/>
+<rect x="-95" y="-75" width="190" height="144" rx="5" fill="#193851"/>
+<text y="-46" font-size="22" fill="white" font-weight="bold">Oscar</text>
+<use xlink:href="#wave" color="#6ae1c7" transform="translate(0 -10) scale(.78)"/>
+<rect x="-62" y="23" width="124" height="34" rx="17" fill="#70e5c8"/>
+<text y="46" font-size="18" font-weight="bold">Parler</text>
+<text y="92" font-size="15" fill="#cedce6" font-weight="bold">M5Stack</text></g>
+</g><text x="526" y="417" font-size="22" font-weight="700" fill="#08776d" text-anchor="middle">USB-C</text>
+<text x="526" y="484" font-size="20" font-weight="400" fill="#425d71" text-anchor="middle">Installation</text>
+<text x="940" y="357" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Ouvrez Studio dans Chrome ou Edge.</text>
+<text x="940" y="389" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Branchez le CoreS3 et installez le firmware.</text>
+<text x="940" y="441" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Connectez-le au Wi-Fi 2,4 GHz.</text>
+<text x="940" y="473" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Entrez une clé API Gemini ou OpenAI.</text>
+<text x="940" y="525" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Personnalisez votre assistant.</text>
+<text x="940" y="557" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Choisissez son nom, sa voix et sa langue.</text>
+<rect x="65" y="602" width="1310" height="410" rx="26" fill="#102d46"/><text x="98" y="659" font-size="34" font-weight="700" fill="white" text-anchor="start">2   /   Comment VoiceKit fait parler Oscar</text>
+<text x="98" y="704" font-size="24" font-weight="400" fill="#d0e2f2" text-anchor="start">Une fois configuré, le CoreS3 peut rester branché pour son alimentation. Il joint le service d’IA par Wi-Fi.</text>
+<rect x="105" y="744" width="272" height="139" rx="15" fill="#22445f"/><text x="241" y="784" font-size="25" font-weight="700" fill="white" text-anchor="middle">Vous</text>
+<text x="241" y="825" font-size="22" font-weight="400" fill="white" text-anchor="middle">Parler → Écoute</text>
+<text x="241" y="854" font-size="22" font-weight="400" fill="white" text-anchor="middle">Parlez, puis validez.</text>
+<path d="M384 813h32l-9 -9m9 9l-9 9" stroke="#7debd2" fill="none" stroke-width="3"/><rect x="424" y="744" width="272" height="139" rx="15" fill="#11555a"/><text x="560" y="784" font-size="25" font-weight="700" fill="#7debd2" text-anchor="middle">VoiceKit</text>
+<text x="560" y="825" font-size="22" font-weight="400" fill="white" text-anchor="middle">Les micros captent</text>
+<text x="560" y="854" font-size="22" font-weight="400" fill="white" text-anchor="middle">votre question.</text>
+<path d="M703 813h32l-9 -9m9 9l-9 9" stroke="#7debd2" fill="none" stroke-width="3"/><rect x="743" y="744" width="272" height="139" rx="15" fill="#22445f"/><text x="879" y="784" font-size="25" font-weight="700" fill="white" text-anchor="middle">Gemini ou OpenAI</text>
+<text x="879" y="825" font-size="22" font-weight="400" fill="white" text-anchor="middle">Le service d’IA prépare</text>
+<text x="879" y="854" font-size="22" font-weight="400" fill="white" text-anchor="middle">une réponse vocale.</text>
+<path d="M1022 813h32l-9 -9m9 9l-9 9" stroke="#7debd2" fill="none" stroke-width="3"/><rect x="1062" y="744" width="272" height="139" rx="15" fill="#11555a"/><text x="1198" y="784" font-size="25" font-weight="700" fill="#7debd2" text-anchor="middle">VoiceKit</text>
+<text x="1198" y="825" font-size="22" font-weight="400" fill="white" text-anchor="middle">Le haut-parleur diffuse</text>
+<text x="1198" y="854" font-size="22" font-weight="400" fill="white" text-anchor="middle">la réponse d’Oscar.</text>
+<text x="105" y="931" font-size="26" font-weight="700" fill="white" text-anchor="start">« Oscar, combien font six fois sept ? »</text>
+<use xlink:href="#wave" color="#7debd2" transform="translate(721 924) scale(.7)"/><text x="1334" y="931" font-size="26" font-weight="700" fill="#7debd2" text-anchor="end">« Six fois sept font quarante-deux. »</text>
+<text x="720" y="980" font-size="22" font-weight="400" fill="#cfdfef" text-anchor="middle">Sur le CoreS3, la bibliothèque C++ VoiceKit gère les micros, la connexion au service d’IA et le haut-parleur.</text>
+<rect x="66" y="1052" width="54" height="46" rx="12" fill="#08776d"/><text x="93" y="1086" font-size="26" font-weight="700" fill="white" text-anchor="middle">3</text>
+<text x="140" y="1086" font-size="33" font-weight="700" fill="#102d46" text-anchor="start">Explorez les cinq démonstrations de l’onglet « Applications »</text>
+<text x="92" y="1146" font-size="19" font-weight="700" fill="#08776d" text-anchor="start">APPLICATION</text>
+<text x="479" y="1146" font-size="19" font-weight="700" fill="#08776d" text-anchor="start">CE QUE VOUS FAITES</text>
+<text x="905" y="1146" font-size="19" font-weight="700" fill="#08776d" text-anchor="start">CE QUE LE CORES3 FAIT</text>
+<rect x="66" y="1165" width="1308" height="64" rx="10" fill="#e6eff5"/><text x="92" y="1205" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Faire parler le CoreS3</text>
+<text x="479" y="1205" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Saisissez « Bonjour Genève ! »</text>
+<text x="905" y="1205" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Il lit le texte avec la voix choisie.</text>
+<text x="92" y="1269" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Afficher ce que je dis</text>
+<text x="479" y="1269" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Prononcez une phrase.</text>
+<text x="905" y="1269" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Il affiche vos paroles en texte.</text>
+<rect x="66" y="1293" width="1308" height="64" rx="10" fill="#e6eff5"/><text x="92" y="1333" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Assistant personnel</text>
+<text x="479" y="1333" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Posez une question à Oscar.</text>
+<text x="905" y="1333" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Il répond avec la voix et le ton choisis.</text>
+<text x="92" y="1397" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Commandes vocales</text>
+<text x="479" y="1397" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Demandez une baisse du volume.</text>
+<text x="905" y="1397" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Il applique la commande localement.</text>
+<rect x="66" y="1421" width="1308" height="64" rx="10" fill="#e6eff5"/><text x="92" y="1461" font-size="22" font-weight="700" fill="#102d46" text-anchor="start">Quiz interactif</text>
+<text x="479" y="1461" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Touchez la réponse de votre choix.</text>
+<text x="905" y="1461" font-size="22" font-weight="400" fill="#425d71" text-anchor="start">Il compte les points hors ligne, sans voix.</text>
+<rect x="66" y="1528" width="1308" height="160" rx="20" fill="#d9f4ec"/><text x="97" y="1576" font-size="29" font-weight="700" fill="#08776d" text-anchor="start">Facultatif   /   Du premier essai au projet C++</text>
+<text x="97" y="1620" font-size="23" font-weight="400" fill="#102d46" text-anchor="start">Dans chaque application, « Voir le code » permet d’examiner les fichiers générés et de télécharger le projet PlatformIO.</text>
+<text x="97" y="1658" font-size="23" font-weight="400" fill="#102d46" text-anchor="start">L’archive ZIP exclut les mots de passe et les clés API. Vous pouvez utiliser les cinq démonstrations sans ouvrir le code.</text>
+<g transform="translate(0 1740)"><rect width="1440" height="146" fill="#102d46"/>
+<text x="55" y="42" fill="white" font-size="26" font-weight="bold">Édition Web  ·  Studio v0.7.3.2    /    Firmware CoreS3 v0.5.6    /    VoiceKit v0.6.7.2</text>
+<text x="55" y="84" fill="#79e8d8" font-size="24" font-weight="bold">En développement  ·  Studio v0.7.5.1    /    Firmware CoreS3 v0.5.8</text>
+<text x="55" y="120" fill="white" font-size="23">Les profils personnels gardent leur identité après un changement de nom.</text></g></svg>
